@@ -147,12 +147,22 @@ Eksploitasi dinyatakan berhasil karena:
 - `id` menunjukkan UID dan GID bernilai `0`.
 - File `/root/proof.txt` berhasil dibaca.
 
-Screenshot yang dilampirkan:
-1. Hasil enumerasi manual.
-2. Hasil LinPEAS.
-3. Eksekusi perintah eksploitasi.
-4. Verifikasi `whoami` dan `id`.
-5. Pembacaan `/root/proof.txt`.
+
+**- Hasil LinPEAS — Pemeriksaan Kernel dan Security**
+
+<img width="1918" height="1053" alt="image" src="https://github.com/user-attachments/assets/a426f0b0-7bcc-421a-90ee-3aede00d262e" />
+
+**- Hasil LinPEAS — Cron Job Enumeration**
+
+<img width="1918" height="1078" alt="image" src="https://github.com/user-attachments/assets/828b4949-6888-4f08-88ab-9697035a43b4" />
+
+**- Hasil LinPEAS — Pemeriksaan File dan Direktori User**
+
+<img width="1918" height="1066" alt="image" src="https://github.com/user-attachments/assets/9e73e1c7-877e-4055-b5e6-1fe72b9f814c" />
+
+**- Bukti Keberhasilan Eksploitasi — Linux Privilege Escalation**
+
+<img width="759" height="252" alt="image" src="https://github.com/user-attachments/assets/1e74db52-b575-4398-bfaa-05890f79f0db" />
 
 ---
 
@@ -203,8 +213,6 @@ Kesimpulannya, enumerasi manual membantu memahami konfigurasi dan hubungan antar
 | Cron Job | Root menjalankan script yang dapat dimodifikasi user biasa | Pastikan seluruh script dan direktori yang digunakan cron hanya dapat dimodifikasi oleh administrator |
 
 Penerapan prinsip **Least Privilege** penting untuk memastikan setiap user hanya memperoleh hak akses sesuai kebutuhan.
-
-### Lampiran Bukti Praktikum
 
 ---
 
